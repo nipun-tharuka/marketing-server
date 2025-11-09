@@ -1,0 +1,40 @@
+{
+  "server": {
+    "port": 3000,
+    "welcomeMessage": "SCAM API Server Listening on Development Mode"
+  },
+  "db": {
+    "path": "mongodb+srv://easytravelappnipun:VRf2TvHxvZBzTN2G@easytravelapp.jcifyj4.mongodb.net/sca-project?retryWrites=true&w=majority&appName=EasyTravelApp"
+  },
+  "auth": {
+    "accessToken": {
+      "issuer": "Scam Project",
+      "expiresIn": "1h",
+      "passphrase": "scam_project_dev_access"
+    },
+    "refreshToken": {
+      "issuer": "Scam Project",
+      "expiresIn": "30d",
+      "secret": "83868e215f9df84c02189ea350a2e709be5bb37905410355cd115fd6c2cdda1d",
+      "errorMessage": "jwt expired"
+    },
+    "passwordReset": {
+      "time": 10,
+      "unit": "minutes"
+    }
+  },
+  "aws-s3": {
+    "accessKeyId": "AKIATTSKFQ5LPBYJAIDB",
+    "baseUrl": "https://akshyadev.s3.eu-north-1.amazonaws.com",
+    "bucketName": "akshyadev",
+    "folder": "scam",
+    "hostedZoneName": "",
+    "region": "eu-north-1",
+    "secretAccessKey": "qMVi65I1dpOxuPkhRbjH7tJM/Kv7k5jRr9eVM1fJ"
+  },
+  "email": {
+    "user": "europcarchatgpttransfer@gmail.com",
+    "password": "ejve swuy gmbq quhj"
+  },
+  "frontEndUrl": "http://localhost:5173"
+}

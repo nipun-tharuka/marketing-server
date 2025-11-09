@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <!--    Roboto Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+            href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+            rel="stylesheet">
+    <!--    Icons-->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css"/>
+    <title>User Registration</title>
+</head>
+
+<body style="background: #ffffff; color: black;">
+<div class="content" style="display: grid; background-color: #F8F8F8; padding-top: 4rem;  padding-bottom: 4rem;  margin-right: auto; margin-left: auto">
+    <div style="display: grid; margin: auto;">
+        <div style="display: grid; margin: 0 auto 2rem auto;">
+            <img src="https://akshyadev.s3.eu-north-1.amazonaws.com/victrix/b4cae09c-bf7e-4333-a06e-c7333d4627ad.png"
+                 alt="Company Logo"
+                 style="height: 50px; width: 180px;"/>
+        </div>
+        <div class="card" style="display: grid;  margin: auto; width: 700px; padding-top: 13px;padding-bottom: 13px; border-radius: 15px;  background-color: #ffffff;  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);">
+            <h2 class="title" style="font-size: 27px; font-weight: 600; color: #000;  padding-left: 20px; padding-right: 20px">User Account <span
+                        style="color: #577C8E">Created</span></h2>
+            <hr style="width: 100%; background-color: #2F4157;">
+            <div style="padding-left: 20px; padding-right: 20px; margin-top: 10px; margin-bottom: 30px">
+                <div>
+                    <p style="font-size: 15px; font-weight: 350">Your Vehicle Trader account has been created, please
+                        <br>
+                        use the username and password listed below to access your account.
+                    </p>
+                </div>
+                <a id="log-btn" href="<%= url %>">
+                    <button style=" background-color: #2F4157;
+                border-radius: 7px;
+                padding: 10px 32px;">
+                        <span style="color: #CFB680; font-weight: 800; font-size: 15px; text-transform: capitalize;">Login</span>
+                    </button>
+                </a>
+            </div>
+            <div id="support" style="text-align: center; padding-left: 20px;  padding-right: 20px;">
+                <p style="font-size: 15px; font-weight: 350">If you're having trouble contact our support team: <a
+                            href="#" style=" color: black"><b>Infro@vehicaletrade.com</b></a></p>
+            </div>
+        </div>
+    </div>
+
+</div>
+</body>
+
+</html>
